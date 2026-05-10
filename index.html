@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions - Game Booster by Xypher Labs</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: #0A0A0A;
+            color: #E8E8E8;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            padding: 24px 16px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        h1 {
+            color: #39FF14;
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+        .subtitle {
+            color: #A0A0B0;
+            font-size: 14px;
+            margin-bottom: 32px;
+        }
+        h2 {
+            color: #00FFFF;
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgba(57, 255, 20, 0.15);
+        }
+        h3 {
+            color: #BF00FF;
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+        p { margin-bottom: 12px; color: #C0C0D0; font-size: 15px; }
+        ul, ol { margin: 8px 0 16px 24px; }
+        li { color: #C0C0D0; margin-bottom: 6px; font-size: 15px; }
+        li::marker { color: #39FF14; }
+        a { color: #39FF14; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .card {
+            background: #111827;
+            border: 1px solid rgba(57, 255, 20, 0.1);
+            border-radius: 12px;
+            padding: 20px;
+            margin: 16px 0;
+        }
+        .highlight {
+            background: rgba(57, 255, 20, 0.08);
+            border-left: 3px solid #39FF14;
+            padding: 12px 16px;
+            margin: 16px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .warning {
+            background: rgba(255, 0, 127, 0.08);
+            border-left: 3px solid #FF007F;
+            padding: 12px 16px;
+            margin: 16px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(0, 255, 255, 0.12);
+            color: #00FFFF;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        strong { color: #E8E8E8; }
+        .footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(57, 255, 20, 0.15);
+            text-align: center;
+            color: #A0A0B0;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Terms & Conditions</h1>
+<p class="subtitle">Game Booster by Xypher Labs &mdash; Last updated: May 10, 2026</p>
+
+<div class="highlight">
+    <strong>Plain language summary:</strong> Use Game Booster to free up memory and tune system settings (brightness, DND, screen rotation) for gaming. The app may close background apps to free RAM. Results vary by device. Use at your own discretion.
+</div>
+
+<h2>1. Acceptance of Terms</h2>
+<p>By downloading, installing, or using Game Booster ("the App"), you agree to be bound by these Terms and Conditions ("Terms"). If you do not agree to these Terms, do not use the App.</p>
+<p>These Terms constitute a legal agreement between you ("User", "you") and Xypher Labs ("Company", "we", "us", "our"), the developer and publisher of Game Booster.</p>
+
+<h2>2. Description of Service</h2>
+<p>Game Booster is a device optimization utility that provides:</p>
+<ul>
+    <li><strong>RAM Management:</strong> Closing background processes to free memory</li>
+    <li><strong>System Settings Optimization:</strong> Adjusting brightness, DND mode, and screen rotation. (Disabling system animations is available only on devices where the user has separately granted <code>WRITE_SECURE_SETTINGS</code> via ADB.)</li>
+    <li><strong>Performance Monitoring:</strong> Real-time CPU, RAM, GPU, temperature, and FPS tracking</li>
+    <li><strong>Game Detection:</strong> Automatic identification of installed games and per-game optimization profiles</li>
+    <li><strong>Network Speed Testing:</strong> Measuring download, upload, and ping speeds</li>
+    <li><strong>In-Game Overlay:</strong> Floating performance metrics display</li>
+    <li><strong>Auto-Boost:</strong> Automatic optimization when a game is launched</li>
+</ul>
+
+<h2>3. License Grant</h2>
+<p>We grant you a limited, non-exclusive, non-transferable, revocable license to use the App on your personal Android device, subject to these Terms.</p>
+<p>You may NOT:</p>
+<ul>
+    <li>Copy, modify, decompile, reverse engineer, or disassemble the App</li>
+    <li>Distribute, sell, lease, or sublicense the App</li>
+    <li>Use the App for any illegal or unauthorized purpose</li>
+    <li>Remove any copyright or proprietary notices from the App</li>
+    <li>Use the App to harm, interfere with, or disrupt other services or devices</li>
+</ul>
+
+<h2>4. System Modifications</h2>
+
+<div class="warning">
+    <strong>Important:</strong> Game Booster modifies certain system settings to optimize performance. These modifications are temporary and reversible.
+</div>
+
+<h3>4.1 What the App Modifies</h3>
+<p>When you activate a boost or optimization mode, the App may:</p>
+<ul>
+    <li>Kill background processes (using Android's <code>killBackgroundProcesses</code> API)</li>
+    <li>Enable Do Not Disturb mode (silencing calls and notifications)</li>
+    <li>Adjust screen brightness (lowering for battery saving or maximizing for performance)</li>
+    <li>Lock screen rotation</li>
+    <li>Display a floating overlay window</li>
+</ul>
+
+<h3>4.2 Restoration of Settings</h3>
+<p>The App saves your original settings before making changes and restores them when you deactivate a boost mode or stop the monitoring service. If the App crashes or is force-stopped, some settings may not be restored automatically. You can always reset these manually in your device settings.</p>
+
+<h3>4.3 Android Permissions</h3>
+<p>The App requires certain special permissions to function. These permissions are requested at runtime, and you may deny or revoke them at any time through your device settings. Denying permissions will disable the corresponding features but will not affect other App functionality.</p>
+
+<h2>5. Performance Claims & Disclaimers</h2>
+
+<div class="card">
+    <h3>5.1 No Guaranteed Results</h3>
+    <p>Performance improvements vary depending on your device model, Android version, available RAM, running applications, and other factors. The App does not guarantee specific FPS improvements, temperature reductions, or battery savings.</p>
+
+    <h3>5.2 Estimated Metrics</h3>
+    <p>Certain metrics displayed by the App are estimates:</p>
+    <ul>
+        <li><strong>GPU Usage:</strong> Estimated from CPU usage and thermal data (not directly measurable without root access)</li>
+        <li><strong>Apps Cleared:</strong> Estimated from RAM freed (Android does not report exact kill success)</li>
+        <li><strong>Optimization Score:</strong> A composite metric based on RAM, CPU, and temperature readings</li>
+    </ul>
+
+    <h3>5.3 Speed Test Accuracy</h3>
+    <p>Network speed tests are performed against Cloudflare CDN servers. Results may differ from other speed test services due to server location, network congestion, and testing methodology.</p>
+</div>
+
+<h2>6. In-App Purchases & Subscriptions</h2>
+<p>Game Booster may offer premium features through in-app purchases and subscriptions, processed exclusively through Google Play Billing.</p>
+<ul>
+    <li>All purchases are subject to <a href="https://play.google.com/intl/en_us/about/play-terms/">Google Play's Terms of Service</a></li>
+    <li>Subscription renewals are managed by Google Play</li>
+    <li>Refund requests must be directed to Google Play</li>
+    <li>Premium features include: ad removal, exclusive themes, and priority support</li>
+    <li>We reserve the right to change subscription prices with 30 days' notice</li>
+</ul>
+
+<h2>7. Advertisements</h2>
+<p>The free version of the App displays advertisements provided by Google AdMob. Ad content is determined by the ad network, not by us. We are not responsible for the content of third-party advertisements.</p>
+<p>You may remove ads by purchasing a premium subscription.</p>
+
+<h2>8. Intellectual Property</h2>
+<p>All content in the App, including but not limited to the user interface, graphics, animations, sounds, code, and documentation, is the intellectual property of Xypher Labs and is protected by copyright and other intellectual property laws.</p>
+<p>The "Game Booster" name and Xypher Labs logo are trademarks of Xypher Labs.</p>
+
+<h2>9. User Conduct</h2>
+<p>You agree not to:</p>
+<ul>
+    <li>Use the App to gain unfair advantages in online multiplayer games in violation of those games' terms of service</li>
+    <li>Attempt to bypass the App's security features or licensing mechanisms</li>
+    <li>Use the App in any manner that could damage, disable, or impair the App or interfere with any other party's use</li>
+    <li>Use automated means to interact with the App (bots, scripts, scrapers)</li>
+</ul>
+
+<h2>10. Disclaimer of Warranties</h2>
+
+<div class="warning">
+    <p>THE APP IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.</p>
+</div>
+
+<p>We do not warrant that:</p>
+<ul>
+    <li>The App will be uninterrupted, error-free, or free of viruses</li>
+    <li>The App will be compatible with all Android devices</li>
+    <li>Killing background processes will not affect your running applications</li>
+    <li>Performance improvements will be noticeable on all devices</li>
+    <li>The App will not conflict with other optimization tools</li>
+</ul>
+
+<h2>11. Limitation of Liability</h2>
+<p>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, XYPHER LABS SHALL NOT BE LIABLE FOR:</p>
+<ul>
+    <li>Any indirect, incidental, special, consequential, or punitive damages</li>
+    <li>Loss of data, profits, or business opportunities</li>
+    <li>Damage to your device or other software resulting from the App's use</li>
+    <li>Any issues arising from the killing of background processes (including loss of unsaved data in background apps)</li>
+    <li>System settings not being properly restored after a boost</li>
+</ul>
+<p>Our total liability shall not exceed the amount you paid for the App in the 12 months preceding the claim.</p>
+
+<h2>12. Third-Party Services</h2>
+<p>The App integrates with the following third-party services, each governed by their own terms:</p>
+<ul>
+    <li><a href="https://firebase.google.com/terms">Firebase (Analytics & Crashlytics)</a></li>
+    <li><a href="https://policies.google.com/terms">Google Play Services</a></li>
+    <li><a href="https://developers.google.com/admob/terms">Google AdMob (Advertising)</a></li>
+    <li><a href="https://www.cloudflare.com/terms/">Cloudflare (Speed Tests)</a></li>
+</ul>
+<p>We are not responsible for the availability, accuracy, or content of third-party services.</p>
+
+<h2>13. Updates & Changes</h2>
+<p>We may update the App from time to time to add features, fix bugs, or improve performance. We may also modify these Terms at any time. Continued use of the App after changes constitutes acceptance of the revised Terms.</p>
+<p>We reserve the right to discontinue the App at any time without notice.</p>
+
+<h2>14. Termination</h2>
+<p>We may terminate or suspend your access to the App immediately, without prior notice, for any reason, including breach of these Terms. Upon termination:</p>
+<ul>
+    <li>Your license to use the App is revoked</li>
+    <li>You must uninstall the App from your device</li>
+    <li>All locally stored data will be deleted upon uninstallation</li>
+</ul>
+
+<h2>15. Governing Law</h2>
+<p>These Terms shall be governed by and construed in accordance with the laws of India, without regard to conflict of law provisions. Any disputes shall be resolved in the courts of competent jurisdiction in India.</p>
+
+<h2>16. Severability</h2>
+<p>If any provision of these Terms is found to be unenforceable or invalid, that provision shall be limited or eliminated to the minimum extent necessary, and the remaining provisions shall remain in full force and effect.</p>
+
+<h2>17. Entire Agreement</h2>
+<p>These Terms, together with our <a href="privacy_policy.html">Privacy Policy</a>, constitute the entire agreement between you and Xypher Labs regarding the use of Game Booster.</p>
+
+<h2>18. Contact Us</h2>
+<div class="card">
+    <p><strong>Xypher Labs</strong></p>
+    <p>Email: <a href="mailto:xypherlabs.dev@gmail.com">xypherlabs.dev@gmail.com</a></p>
+    <p>Developer: Xypher Labs on Google Play</p>
+    <p>App: Game Booster (com.xypherlabs.gamebooster)</p>
+</div>
+
+<div class="footer">
+    <p>&copy; 2026 Xypher Labs. All rights reserved.</p>
+    <p style="margin-top: 8px;">Game Booster &mdash; Play Harder. Play Smarter.</p>
+</div>
+
+</body>
+</html>
